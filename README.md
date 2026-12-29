@@ -22,9 +22,10 @@ DevOps Engineer and Site Reliability Engineer with 10+ years helping teams ship 
 - Kept production at **99.9% uptime** with solid monitoring, incident response, and sane defaults
 
 ## Certifications
-- AWS Certified DevOps Engineer – Professional — https://s.kris.my.id/awsdevops
-- AWS Certified Developer – Associate — https://s.kris.my.id/awsdeveloper
-- Microsoft Certified: Azure Fundamentals — https://s.kris.my.id/az900
+- [VMware Certified Professional – VMware Cloud Foundation Administrator](https://www.credly.com/badges/41c79f0d-f060-445c-9cc1-39394a68e0d6/public_url) | Valid through October 2029
+- [AWS Certified DevOps Engineer – Professional](https://www.credly.com/badges/2565e9cd-b60c-47c7-89d6-ffc2aee53c05/public_url) | Valid through September 2027
+- [AWS Certified Developer – Associate](https://www.credly.com/badges/35b687dc-6971-4773-a8ba-a50842ac4094/public_url) | Valid through September 2027
+- [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/krismyid/31E639E0F2F0D469?sharingId=E9EBC91309C6A232) | Earned December 2024
 
 ## Training Experience
 
